@@ -1,4 +1,4 @@
-import type { LoginResponse, User, Tokens, LoginPayload } from '~/types/auth';
+import type { LoginResponse, User, Tokens, LoginPayload } from '@/types/auth';
 
 export const useAuth = () => {
   const user = useState<User | null>('auth-user', () => null);

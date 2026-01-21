@@ -1,9 +1,4 @@
 <script setup lang="ts">
-// Page meta
-definePageMeta({
-  layout: "default",
-});
-
 const { login } = useAuth();
 const username = ref("");
 const password = ref("");

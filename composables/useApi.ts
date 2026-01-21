@@ -31,10 +31,9 @@ export const useApi = async <T>(url: string, options: FetchOptions = {}) => {
     
     onRequest({ options }) {
       if (accessToken.value) {
-        options.headers = {
-          ...options.headers,
-          Authorization: `Bearer ${accessToken.value}`,
-        };
+        const headers = new Headers(options.headers);
+        headers.set('Authorization', `Bearer ${accessToken.value}`);
+        options.headers = headers;
       }
     },
 
@@ -110,5 +109,5 @@ export const useApi = async <T>(url: string, options: FetchOptions = {}) => {
     }
   };
 
-  return $fetch<T>(url, params);
+  return $fetch<T>(url, params as unknown as Parameters<typeof $fetch>[1]);
 };
