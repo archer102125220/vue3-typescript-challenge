@@ -4,11 +4,12 @@ import { defineNuxtConfig } from "nuxt/config";
 export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
-
   modules: ["vuetify-nuxt-module", "@nuxt/eslint", "@pinia/nuxt"],
 
-  imports: {
-    dirs: ['app/stores'],
+  runtimeConfig: {
+    public: {
+      apiBase: process.env.VITE_BASE_API,
+    },
   },
 
   typescript: {
@@ -30,15 +31,15 @@ export default defineNuxtConfig({
       /* vuetify options */
     },
   },
-  css: ["~/app/assets/styles/global.scss"],
+  css: ["@/assets/styles/global.scss"],
 
   vite: {
     css: {
       preprocessorOptions: {
         scss: {
           additionalData: `
-            @use "~/app/assets/styles/variable.scss" as *;
-            @use "~/app/assets/styles/mixin.scss" as *;
+            @use "~/assets/styles/variable.scss" as *;
+            @use "~/assets/styles/mixin.scss" as *;
           `,
         },
       },

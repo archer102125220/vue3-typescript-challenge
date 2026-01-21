@@ -1,10 +1,3 @@
-<template>
-  <div
-    v-if="loading"
-    class="loading_bar"
-    :style="`--loading_width:${width};--loading_height:${height}px;--loading_position:${position}`"
-  />
-</template>
 <script setup>
 const props = defineProps({
   position: { type: String, default: "absolute" },
@@ -13,6 +6,14 @@ const props = defineProps({
   width: { type: String, default: "100%" },
 });
 </script>
+
+<template>
+  <div
+    v-if="loading"
+    class="loading_bar"
+    :style="`--loading_width:${width};--loading_height:${height}px;--loading_position:${position}`"
+  />
+</template>
 
 <style lang="scss">
 .loading_bar {

@@ -152,7 +152,7 @@ CSS 屬性必須按照以下順序排列：
 ### 目錄結構
 
 ```
-app/
+/
 ├── assets/
 │   └── styles/           # 全域樣式工具（集中管理）
 │       ├── global.scss   # 全域樣式
@@ -171,7 +171,7 @@ app/
 
 ### 樣式放置原則
 
-1. **全域工具** → `app/assets/styles/` 目錄
+1. **全域工具** → `/assets/styles/` 目錄
    - Mixins (`@mixin`)
    - 變數定義
    - 全域樣式

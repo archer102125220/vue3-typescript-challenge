@@ -21,4 +21,9 @@ nuxtApp.hook("page:finish", () => {
 const loading = computed(() => system.loading);
 </script>
 
-<style lang="scss"></style>
+<style lang="scss">
+.root_style {
+  min-height: 100dvh;
+  box-sizing: border-box;
+}
+</style>
