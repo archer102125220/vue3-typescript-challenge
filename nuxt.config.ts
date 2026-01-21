@@ -5,7 +5,7 @@ export default defineNuxtConfig({
   compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
 
-  modules: ["vuetify-nuxt-module", "@nuxt/eslint"],
+  modules: ["vuetify-nuxt-module", "@nuxt/eslint", "@pinia/nuxt"],
 
   typescript: {
     typeCheck: true,
@@ -50,7 +50,6 @@ export default defineNuxtConfig({
         minPixelValue: 2,
       },
       "./postcss-zerorem.js": {},
-
     },
   },
 });
