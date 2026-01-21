@@ -2291,6 +2291,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/postcss-pxtorem@npm:^6":
+  version: 6.1.0
+  resolution: "@types/postcss-pxtorem@npm:6.1.0"
+  dependencies:
+    postcss: "npm:^8.2.6"
+  checksum: 10c0/2d13ef265e95ccecf48c590f22e443ba929f58ce1cd9bd5bfe355c325eade819d12ca006f0de34a8e3ae39e4441d78574f5b00c9662ed1e6601c8a924e80573a
+  languageName: node
+  linkType: hard
+
 "@types/resolve@npm:1.20.2":
   version: 1.20.2
   resolution: "@types/resolve@npm:1.20.2"
@@ -3094,7 +3103,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"autoprefixer@npm:^10.4.22":
+"autoprefixer@npm:^10.4.22, autoprefixer@npm:^10.4.23":
   version: 10.4.23
   resolution: "autoprefixer@npm:10.4.23"
   dependencies:
@@ -7209,6 +7218,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"postcss-pxtorem@npm:^6.1.0":
+  version: 6.1.0
+  resolution: "postcss-pxtorem@npm:6.1.0"
+  peerDependencies:
+    postcss: ^8.0.0
+  checksum: 10c0/dbf72b4683962ccff49033a25ad0c2e514f7a4a3a203d648314246d6a81b793912b3e00ff70f54da22774d032f4c4c109d6ffbb1f13c834c6cf483a5226bd5db
+  languageName: node
+  linkType: hard
+
 "postcss-reduce-initial@npm:^7.0.5":
   version: 7.0.5
   resolution: "postcss-reduce-initial@npm:7.0.5"
@@ -7272,7 +7290,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.6":
+"postcss@npm:^8.2.6, postcss@npm:^8.5.6":
   version: 8.5.6
   resolution: "postcss@npm:8.5.6"
   dependencies:
@@ -9116,8 +9134,11 @@ __metadata:
   resolution: "vue3-typescript-challenge@workspace:."
   dependencies:
     "@nuxt/eslint": "npm:^1.12.1"
+    "@types/postcss-pxtorem": "npm:^6"
+    autoprefixer: "npm:^10.4.23"
     eslint: "npm:^9.39.2"
     nuxt: "npm:^3.15.2"
+    postcss-pxtorem: "npm:^6.1.0"
     sass: "npm:^1.97.2"
     typescript: "npm:^5.9.3"
     vue-tsc: "npm:^3.2.2"

@@ -40,4 +40,17 @@ export default defineNuxtConfig({
       },
     },
   },
+
+  postcss: {
+    plugins: {
+      autoprefixer: {},
+      "postcss-pxtorem": {
+        rootValue: 16,
+        propList: ["*"],
+        minPixelValue: 2,
+      },
+      "./postcss-zerorem.js": {},
+
+    },
+  },
 });
