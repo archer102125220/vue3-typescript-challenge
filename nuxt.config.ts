@@ -1,0 +1,32 @@
+import { defineNuxtConfig } from 'nuxt/config'
+
+// https://nuxt.com/docs/api/configuration/nuxt-config
+export default defineNuxtConfig({
+  compatibilityDate: '2024-11-01',
+  devtools: { enabled: true },
+  
+  modules: [
+    'vuetify-nuxt-module',
+    '@nuxt/eslint'
+  ],
+
+  typescript: {
+    typeCheck: true,
+    strict: true
+  },
+
+  eslint: {
+    config: {
+      standalone: false
+    }
+  },
+
+  vuetify: {
+    moduleOptions: {
+      /* module specific options */
+    },
+    vuetifyOptions: {
+      /* vuetify options */
+    }
+  }
+})
