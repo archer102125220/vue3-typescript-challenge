@@ -1,0 +1,26 @@
+@use 'sass:map';
+
+// Responsive Breakpoints
+$breakpoints: (
+  'mobile': 707px,
+  'tablet': 1140px
+);
+
+@mixin mobile {
+  @media (max-width: map.get($breakpoints, 'mobile')) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: map.get($breakpoints, 'tablet')) {
+    @content;
+  }
+}
+
+// Layout helper
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

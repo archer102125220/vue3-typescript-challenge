@@ -1,24 +1,21 @@
-import { defineNuxtConfig } from 'nuxt/config'
+import { defineNuxtConfig } from "nuxt/config";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2024-11-01',
+  compatibilityDate: "2024-11-01",
   devtools: { enabled: true },
-  
-  modules: [
-    'vuetify-nuxt-module',
-    '@nuxt/eslint'
-  ],
+
+  modules: ["vuetify-nuxt-module", "@nuxt/eslint"],
 
   typescript: {
     typeCheck: true,
-    strict: true
+    strict: true,
   },
 
   eslint: {
     config: {
-      standalone: false
-    }
+      standalone: false,
+    },
   },
 
   vuetify: {
@@ -27,6 +24,20 @@ export default defineNuxtConfig({
     },
     vuetifyOptions: {
       /* vuetify options */
-    }
-  }
-})
+    },
+  },
+  css: ["~/app/assets/styles/global.scss"],
+
+  vite: {
+    css: {
+      preprocessorOptions: {
+        scss: {
+          additionalData: `
+            @use "~/app/assets/styles/variable.scss" as *;
+            @use "~/app/assets/styles/mixin.scss" as *;
+          `,
+        },
+      },
+    },
+  },
+});
