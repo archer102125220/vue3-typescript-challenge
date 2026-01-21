@@ -1,8 +1,6 @@
-/**
- * Custom PostCSS plugin to fix zero unit calculations
- * Replaces " + 0)" with " + 0rem)" in calc() functions
- */
-module.exports = (opts = {}) => {
+import type { Plugin } from 'postcss';
+
+const postcssZerorem = (opts = {}): Plugin => {
   return {
     postcssPlugin: 'postcss-zerorem',
     Declaration(decl) {
@@ -13,4 +11,6 @@ module.exports = (opts = {}) => {
   };
 };
 
-module.exports.postcss = true;
+(postcssZerorem as any).postcss = true;
+
+export default postcssZerorem;

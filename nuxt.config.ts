@@ -7,6 +7,10 @@ export default defineNuxtConfig({
 
   modules: ["vuetify-nuxt-module", "@nuxt/eslint", "@pinia/nuxt"],
 
+  imports: {
+    dirs: ['app/stores'],
+  },
+
   typescript: {
     typeCheck: true,
     strict: true,
@@ -49,7 +53,7 @@ export default defineNuxtConfig({
         propList: ["*"],
         minPixelValue: 2,
       },
-      "./postcss-zerorem.js": {},
+      "./postcss-zerorem.ts": {},
     },
   },
 });
