@@ -4,19 +4,25 @@
   "scripts": {
     "build": "nuxi build",
     "dev": "nuxi dev",
+    "dev-https": "cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 HTTPS=true nuxt dev --https --ssl-cert ./local-ssl/cert.pem --ssl-key ./local-ssl/key.pem",
+    "generate:api": "tsx scripts/generate-api.ts",
     "generate": "nuxi generate",
     "preview": "nuxi preview",
-    "postinstall": "nuxi prepare",
+    "postinstall": "npm run generate:api && nuxt prepare",
     "lint": "eslint ."
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.12.1",
+    "@types/node": "^25.0.9",
     "@types/postcss-pxtorem": "^6",
     "autoprefixer": "^10.4.23",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3",
     "eslint": "^9.39.2",
     "nuxt": "^3.15.2",
     "postcss-pxtorem": "^6.1.0",
     "sass": "^1.97.2",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "vue-tsc": "^3.2.2",
     "vuetify-nuxt-module": "^0.19.3"

@@ -22,7 +22,8 @@
       "@/*": ["./*"]
     },
     "types": [
-      "vuetify-nuxt-module"
+      "vuetify-nuxt-module",
+      "node"
     ]
   },
   "include": [
